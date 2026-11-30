@@ -1,0 +1,73 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..300;1,100..700&display=swap');
+
+:root{
+	--dark-red: #E03C1F;
+	--nbar-bottom-dark-red: #B83119;
+}
+
+*{
+    transition-duration: 0.25s;
+	font-family: 'Josefin Sans';
+	white-space: none;
+}
+
+body{
+	background: #fff;
+	margin: 0;
+	color: #000;
+	font-family: 'Josefin Sans';
+	width: calc(100vw - 20px);
+}
+.navbar{
+	background: linear-gradient(var(--dark-red), var(--nbar-bottom-dark-red));
+	width: calc(100vw - 20px);
+	height: 30px;
+	position: relative;
+	padding: 0px 10px;
+}
+.homeicon{
+	color:#fff;
+}
+.nbar-section{
+	color:#fff;
+	background-color: transparent;
+	border: none;
+	height: 100%;
+	border-top-left-radius: 10px;
+	border-top-right-radius: 10px;
+	offset: 0px 25px;
+	padding: 10px;
+}
+.nbar-section:hover{
+	cursor: pointer;
+	background-color: #0002;
+}
+.nbar-section:active{
+	cursor: pointer;
+	background-color: #0004;
+}
+.selected-section{
+	background-color: #fff;
+	border: none;
+	height: 100%;
+	border-top-left-radius: 10px;
+	border-top-right-radius: 10px;
+	padding: 0px 25px;
+}
+
+[data-tab-info] {
+	opacity: 0;
+	display: none;
+}
+
+.active[data-tab-info] {
+	opacity: 100;
+	display: block;
+}
+
+.page{
+	height: 100%;
+	width: 100%;
+	padding: 0px 5px;
+}

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+
+<html>
+	<head>
+		<link rel="stylesheet" href="hassstyles.css">
+		<link rel="icon" href="favico.png">
+	</head>
+	<body>
+		<div class="navbar">
+			<button class="selected-section" data-tab="#t1">Cool Burns</button>
+			<button class="nbar-section" data-tab="#t2">Aboriginal Fishing</button>
+			<button class="nbar-section" data-tab="#t3">Seasonal Harvesting</button>
+			<button class="nbar-section" data-tab="#t4">Citations</button>
+		</div>
+		<div class="page active" id="t1" data-tab-info>
+			<h1>Cool Burns</h1>
+			<br>
+			<h2 style="font-weight:1000">What are cool burns?<h2>
+			<hr>
+			<span style="font-weight:300">
+			Cool burns are a type of land management practice carried out by First Nations Australians. It involves controlled burning of Country in order to refresh flora, reduce wildfire fuel, and help with hunting fauna.
+			</span>
+			<br>
+			<h2 style="font-weight:1000">How is it carried out?<h2>
+			<hr>
+			<span style="font-weight:300">
+			It is carried out by picking a spot during a cool temperature late in the afternoon and when vegetation is moist. This keeps the flames easy to manage and put out if they get out of control. Then, the area is assesed to make sure animal habitats will either not be damaged or at most be lightly scorched.
+			</span>
+			<br>
+			<h2 style="font-weight:1000">How does it help the environment?<h2>
+			<hr>
+			<span style="font-weight:300">
+			It can help the environment by:
+			<ul>
+				<li>Promoting revegetation -- Burning can speed up seed and vegetation growth by bringing down nutrients into the ground.
+				<li>Producing food -- Some seeds can be affected by this and such seed's plants can grow into food that can be eaten.
+				<li>Helping animals -- Some animals abuse the fact that other animals are scared of fire and they can easily catch a meal due to fear.</li>
+			</ul>
+			</span>
+		</div>
+		<div class="page" id="t2" data-tab-info>
+			<h1>Aboriginal Fishing</h1>
+			<br>
+			<h2 style="font-weight=1000">What is Aboriginal fishing?</h2>
+			<h2>
+			<hr>
+			<span style="font-weight:300">
+			Aboriginal fishing is a method of fishing used by Aboriginal people <sub>(duh doy)</sub>. It involves many things such as fish traps, drag nets, and spears.
+			</span>
+			</h2>
+			<h2 style="font-weight=1000">How is it carried out?</h2>
+			<h2>
+			<hr>
+			<span style="font-weight:300">
+			Aboriginal fishing is usually carried out via hitting fish with spears, trapping fish with nets in rivers, and dragging nets across a small body of water to catch many fish at once.
+			</span>
+			</h2>
+			<h2 style="font-weight=1000">How does it help the environment and people?</h2>
+			<h2>
+			<hr>
+			<span style="font-weight:300">
+			It can help the environment and people by:
+			<ul>
+				<li>No rubbish left behind -- Spear fishing reduces the chance of gear falling into the water and potentially harming fish and stuff.</li>
+				<li>Passive fishing -- Fish traps avoid heavy work that is usually wasted via spear fishing or net fishing.
+				<li>Efficient fishing -- Nets can greatly increase efficiency by catching way more fish at once.
+			</ul>
+			</span>
+			</h2>
+		</div>
+		<div class="page" id="t3" data-tab-info>
+			<h1>Seasonal Harvesting</h1>
+			<br>
+			<h2 style="font-weight=1000">What is Seasonal Harvesting?</h2>
+			<h2>
+			<hr>
+			<span style="font-weight:300">
+			Seasonal Harvesting is a method of farming used by Aboriginal people. It involves picking crops during their ripe season, which can improve flavour and nutrition.
+			</span>
+			</h2>
+			<h2 style="font-weight=1000">How is it carried out?</h2>
+			<h2>
+			<hr>
+			<span style="font-weight:300">
+			Seasonal harvesting is carried out via picking crops at their natural ripe time. It improves nutrition and flavour
+			</span>
+			</h2>
+			<h2 style="font-weight=1000">How does it help the environment and people?</h2>
+			<h2>
+			<hr>
+			<span style="font-weight:300">
+			It can help the environment and people by:
+			<ul>
+				<li>Making sure food is fresh -- Seasonal harvesting can fix the issue that is food spoiling early. Said issue only arises when crops are harvested at the same time.</li>
+				<li>Making sure food is delicious -- Seasonal harvesting can improve the taste of food as ripe food usually has a richer taste than old or underdeveloped plants.</li>
+				<li>Making sure food is nutritious -- Seasonal harvesting can improve the nutrition of food as it is harvested early when it still has nuitrition that is usually used for growing the plant.</li>
+			</ul>
+			</span>
+			</h2>
+		</div>
+		<div class="page" id="t4" data-tab-info>
+			<h1>Citations</h1>
+			<br>
+			<h2 style="font-weight:1000">Cool Burns</h2>
+			<hr>
+			<a href="https://www.ffm.vic.gov.au/bushfire-fuel-and-risk-management/cultural-fire">Victorian Government</a>
+			<h2 style="font-weight:1000">Advanced Fishing</h2>
+			<hr>
+			<a href="https://aiatsis.gov.au/brief-introduction-indigenous-fishing">AIATSIS</a>
+			<h2 style="font-weight:1000">Seasonal Harvesting</h2>
+			<hr>
+			<a href="https://deadlystory.com/page/culture/Life_Lore/Food">Deadly Story</a>
+		</div>
+		<script type="text/javascript">
+			// Thank you geeksforgeeks.org
+			// function to get each tab details
+			const tabs = document.querySelectorAll('[data-tab]')
+			const tabInfos = document.querySelectorAll('[data-tab-info]')
+
+			tabs.forEach(tab => {
+				tab.addEventListener('click', () => {
+					const target = document.querySelector(tab.dataset.tab);
+					tabs.forEach(i => {
+						i.classList.remove('selected-section')
+						i.classList.add('nbar-section')
+					})
+					tabInfos.forEach(tabInfo => {
+						tabInfo.classList.remove('active')
+					})
+					target.classList.add('active');
+					tab.classList.add('selected-section')
+					tab.classList.remove('nbar-section')
+				})
+			})
+		</script>
+	</body>
+</html>
